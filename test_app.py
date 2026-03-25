@@ -7,8 +7,3 @@ def test_add():
 def test_subtract():
     assert subtract(5, 2) == 3
     print("subtract test passed!")
-```
-
-Save and exit same way:
-```
-CTRL + X → Y → Enter
