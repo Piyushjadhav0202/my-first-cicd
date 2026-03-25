@@ -23,8 +23,3 @@ jobs:
 
       - name: Step 4 - Run tests
         run: pytest test_app.py -v
-```
-
-Save and exit:
-```
-CTRL + X → Y → Enter
